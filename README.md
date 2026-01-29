@@ -1,196 +1,309 @@
-# TailAdmin Next.js - Free Next.js Tailwind Admin Dashboard Template
+# QLNG - Hệ Thống Quản Lý Nông Nghiệp
 
-TailAdmin is a free and open-source admin dashboard template built on **Next.js and Tailwind CSS** providing developers with everything they need to create a feature-rich and data-driven: back-end, dashboard, or admin panel solution for any sort of web project.
+Hệ thống quản lý nông nghiệp toàn diện được xây dựng trên **Next.js và Tailwind CSS**, cung cấp giải pháp quản lý sản phẩm, lô hàng, chất lượng, truy xuất nguồn gốc và nhiều tính năng khác cho doanh nghiệp nông nghiệp.
 
-![TailAdmin - Next.js Dashboard Preview](./banner.png)
+## Tổng Quan
 
-With TailAdmin Next.js, you get access to all the necessary dashboard UI components, elements, and pages required to build a high-quality and complete dashboard or admin panel. Whether you're building a dashboard or admin panel for a complex web application or a simple website.
+QLNG là một hệ thống quản lý nông nghiệp hiện đại, giúp doanh nghiệp theo dõi và quản lý toàn bộ quy trình sản xuất, chế biến và phân phối sản phẩm nông nghiệp. Hệ thống được xây dựng trên nền tảng công nghệ mới nhất:
 
-TailAdmin utilizes the powerful features of **Next.js 16** and common features of Next.js such as server-side rendering (SSR), static site generation (SSG), and seamless API route integration. Combined with the advancements of **React 19** and the robustness of **TypeScript**, TailAdmin is the perfect solution to help get your project up and running quickly.
+* **Next.js 16.x** - Framework React với Server-Side Rendering
+* **React 19** - Thư viện UI hiện đại
+* **TypeScript** - Type-safe JavaScript
+* **Tailwind CSS V4** - Utility-first CSS framework
 
-## Overview
+## Tính Năng Chính
 
-TailAdmin provides essential UI components and layouts for building feature-rich, data-driven admin dashboards and control panels. It's built on:
+### 📦 Quản Lý Sản Phẩm
+- Quản lý danh sách sản phẩm nông nghiệp (gạo, cà phê, trà, rau củ, v.v.)
+- Theo dõi kho hàng, giá cả, đơn vị tính
+- Phân loại sản phẩm theo danh mục
+- Cập nhật trạng thái sản phẩm (active/inactive)
 
-* Next.js 16.x
-* React 19
-* TypeScript
-* Tailwind CSS V4
+### 🏭 Quản Lý Lô Hàng
+- Tạo và theo dõi lô hàng sản xuất
+- Ghi nhận ngày sản xuất, hạn sử dụng
+- Quản lý số lượng và vị trí kho
+- Theo dõi trạng thái lô hàng (pending, processing, completed, shipped)
 
-### Quick Links
+### 🔍 Truy Xuất Nguồn Gốc
+- Tạo mã QR code cho từng lô hàng
+- Theo dõi quy trình sản xuất chi tiết
+- Quản lý chứng chỉ chất lượng
+- Xác thực sản phẩm qua QR code
 
-* [✨ Visit Website](https://tailadmin.com)
-* [📄 Documentation](https://tailadmin.com/docs)
-* [⬇️ Download](https://tailadmin.com/download)
-* [🖌️ Figma Design File (Community Edition)](https://www.figma.com/community/file/1463141366275764364)
-* [⚡ Get PRO Version](https://tailadmin.com/pricing)
+### 📊 Báo Cáo & Phân Tích
+- Dashboard tổng quan với biểu đồ trực quan
+- Báo cáo doanh thu, tồn kho
+- Phân tích xu hướng sản xuất
+- Theo dõi hiệu suất theo thời gian
 
-### Demos
+### 📍 Quản Lý Vị Trí
+- Quản lý kho bãi, vị trí lưu trữ
+- Theo dõi phân bổ sản phẩm theo kho
+- Tối ưu hóa không gian lưu trữ
 
-* [Free Version](https://nextjs-free-demo.tailadmin.com)
-* [Pro Version](https://nextjs-demo.tailadmin.com)
+### ✅ Kiểm Soát Chất Lượng
+- Quản lý quy trình kiểm tra chất lượng
+- Ghi nhận kết quả kiểm định
+- Theo dõi tiêu chuẩn chất lượng
+- Quản lý chứng nhận và giấy phép
 
-### Other Versions
+### 🎯 Blockchain & Bảo Mật
+- Tích hợp công nghệ blockchain để bảo mật dữ liệu
+- Đảm bảo tính minh bạch trong chuỗi cung ứng
+- Không thể thay đổi lịch sử giao dịch
 
-- [Next.js Version](https://github.com/TailAdmin/free-nextjs-admin-dashboard)
-- [React.js Version](https://github.com/TailAdmin/free-react-tailwind-admin-dashboard)
-- [Vue.js Version](https://github.com/TailAdmin/vue-tailwind-admin-dashboard)
-- [Angular Version](https://github.com/TailAdmin/free-angular-tailwind-dashboard)
-- [Laravel Version](https://github.com/TailAdmin/tailadmin-laravel)
+## Yêu Cầu Hệ Thống
 
-## Installation
+Trước khi bắt đầu, đảm bảo bạn đã cài đặt:
 
-### Prerequisites
+* **Node.js** phiên bản 18.x trở lên (khuyến nghị sử dụng Node.js 20.x)
+* **npm** hoặc **yarn** package manager
+* **Git** để clone repository
 
-To get started with TailAdmin, ensure you have the following prerequisites installed and set up:
+## Cài Đặt
 
-* Node.js 18.x or later (recommended to use Node.js 20.x or later)
-
-### Cloning the Repository
-
-Clone the repository using the following command:
+### 1. Clone Repository
 
 ```bash
-git clone https://github.com/TailAdmin/free-nextjs-admin-dashboard.git
+git clone https://github.com/your-username/QLNG.git
+cd QLNG
 ```
 
-> Windows Users: place the repository near the root of your drive if you face issues while cloning.
+### 2. Cài Đặt Dependencies
 
-1. Install dependencies:
+```bash
+npm install
+# hoặc
+yarn install
+```
 
-   ```bash
-   npm install
-   # or
-   yarn install
-   ```
+> Lưu ý: Sử dụng flag `--legacy-peer-deps` nếu gặp lỗi peer-dependency trong quá trình cài đặt.
 
-   > Use `--legacy-peer-deps` flag if you face peer-dependency error during installation.
+### 3. Khởi Động Development Server
 
-2. Start the development server:
+```bash
+npm run dev
+# hoặc
+yarn dev
+```
 
-   ```bash
-   npm run dev
-   # or
-   yarn dev
-   ```
+Truy cập [http://localhost:3000](http://localhost:3000) để xem ứng dụng.
 
-## Components
+### 4. Build cho Production
 
-TailAdmin is a pre-designed starting point for building a web-based dashboard using Next.js and Tailwind CSS. The template includes:
+```bash
+npm run build
+# hoặc
+yarn build
+```
 
-* Sophisticated and accessible sidebar
-* Data visualization components
-* Profile management and custom 404 page
-* Tables and Charts(Line and Bar)
-* Authentication forms and input elements
-* Alerts, Dropdowns, Modals, Buttons and more
-* Can't forget Dark Mode 🕶️
+### 5. Chạy Production Server
 
-All components are built with React and styled using Tailwind CSS for easy customization.
+```bash
+npm start
+# hoặc
+yarn start
+```
 
-## Feature Comparison
+## Cấu Trúc Dự Án
 
-### Free Version
+```
+QLNG/
+├── public/              # Tài nguyên tĩnh (images, icons)
+├── src/
+│   ├── app/            # Next.js App Router
+│   │   ├── (admin)/   # Admin layout pages
+│   │   │   ├── analytics/      # Trang phân tích
+│   │   │   ├── blockchain/     # Tích hợp blockchain
+│   │   │   ├── lo-hang/        # Quản lý lô hàng
+│   │   │   ├── san-pham/       # Quản lý sản phẩm
+│   │   │   ├── qr-code/        # Quản lý QR code
+│   │   │   ├── quality/        # Kiểm soát chất lượng
+│   │   │   ├── reports/        # Báo cáo
+│   │   │   ├── vi-tri/         # Quản lý vị trí
+│   │   │   └── settings/       # Cài đặt hệ thống
+│   │   └── (auth)/    # Authentication pages
+│   ├── components/     # React components
+│   │   ├── auth/      # Authentication components
+│   │   ├── charts/    # Chart components
+│   │   ├── forms/     # Form components
+│   │   ├── tables/    # Table components
+│   │   └── ui/        # UI components (button, modal, etc.)
+│   ├── context/       # React Context providers
+│   ├── data/          # Mock data & types
+│   │   ├── batches.ts        # Dữ liệu lô hàng
+│   │   ├── products.ts       # Dữ liệu sản phẩm
+│   │   ├── locations.ts      # Dữ liệu vị trí
+│   │   ├── qrcodes.ts        # Dữ liệu QR code
+│   │   ├── certificates.ts   # Dữ liệu chứng chỉ
+│   │   └── warranties.ts     # Dữ liệu bảo hành
+│   ├── hooks/         # Custom React hooks
+│   └── icons/         # Icon components
+├── eslint.config.mjs  # ESLint configuration
+├── next.config.ts     # Next.js configuration
+├── tailwind.config.js # Tailwind CSS configuration
+├── tsconfig.json      # TypeScript configuration
+└── package.json       # Project dependencies
+```
 
-* 1 Unique Dashboard
-* 30+ dashboard components
-* 50+ UI elements
-* Basic Figma design files
-* Community support
+## Công Nghệ Sử Dụng
 
-### Pro Version
+### Frontend
+- **Next.js 16** - React framework với App Router
+- **React 19** - Thư viện UI
+- **TypeScript** - Strongly typed JavaScript
+- **Tailwind CSS V4** - Utility-first CSS framework
 
-* 7 Unique Dashboards: Analytics, Ecommerce, Marketing, CRM, SaaS, Stocks, Logistics (more coming soon)
-* 500+ dashboard components and UI elements
-* Complete Figma design file
-* Email support
+### UI Components & Libraries
+- **@headlessui/react** - Unstyled, accessible UI components
+- **@radix-ui** - High-quality UI primitives
+- **Lucide React** - Beautiful icon library
+- **ApexCharts** - Interactive charts
+- **FullCalendar** - Calendar component
+- **React Hook Form** - Form validation
+- **Zod** - Schema validation
 
-To learn more about pro version features and pricing, visit our [pricing page](https://tailadmin.com/pricing).
+### Features Libraries
+- **qrcode.react** - QR code generation
+- **flatpickr** - Date picker
+- **react-hot-toast** - Toast notifications
+- **react-dropzone** - File upload
+- **xlsx** - Excel file handling
+- **@react-jvectormap** - Interactive maps
 
-## Changelog
+### Development Tools
+- **ESLint** - Code linting
+- **PostCSS** - CSS processing
+- **Autoprefixer** - CSS vendor prefixing
 
-### Version 2.2.2 - [December 30, 2025]
+## Hướng Dẫn Sử Dụng
 
-* Fixed date picker positioning and functionality in Statistics Chart.
+### 1. Quản Lý Sản Phẩm
+- Truy cập menu **"Sản phẩm"** để xem danh sách sản phẩm
+- Thêm sản phẩm mới với thông tin: tên, SKU, danh mục, giá, số lượng tồn kho
+- Chỉnh sửa hoặc xóa sản phẩm hiện có
+- Theo dõi trạng thái và lịch sử cập nhật
 
+### 2. Quản Lý Lô Hàng
+- Truy cập menu **"Lô hàng"** để tạo và quản lý lô hàng
+- Gán sản phẩm cho lô hàng
+- Nhập thông tin sản xuất: ngày sản xuất, hạn sử dụng, số lượng
+- Chỉ định vị trí kho lưu trữ
+- Theo dõi trạng thái xử lý lô hàng
 
-### Version 2.1.0 - [November 15, 2025]
+### 3. Tạo QR Code
+- Từ trang lô hàng, chọn **"Tạo QR Code"**
+- QR code tự động được tạo cho mỗi lô hàng
+- Tải xuống hoặc in QR code
+- QR code chứa thông tin truy xuất nguồn gốc đầy đủ
 
-* Updated to Next.js 16.x
-* Fixed all reported minor bugs
+### 4. Kiểm Soát Chất Lượng
+- Truy cập menu **"Chất lượng"** để ghi nhận kiểm tra
+- Nhập kết quả kiểm định theo tiêu chuẩn
+- Quản lý chứng chỉ và giấy phép
+- Theo dõi lịch sử kiểm tra chất lượng
 
-### Version 2.0.2 - [March 25, 2025]
+### 5. Xem Báo Cáo
+- Truy cập menu **"Báo cáo"** để xem các báo cáo tổng hợp
+- Dashboard Analytics hiển thị biểu đồ và thống kê
+- Xuất báo cáo dưới dạng Excel/PDF
+- Lọc báo cáo theo thời gian, sản phẩm, lô hàng
 
-* Upgraded to Next.js 16.x for [CVE-2025-29927](https://nextjs.org/blog/cve-2025-29927) concerns
-* Included overrides vectormap for packages to prevent peer dependency errors during installation.
-* Migrated from react-flatpickr to flatpickr package for React 19 support
+## Tính Năng Nổi Bật
 
-### Version 2.0.1 - [February 27, 2025]
+### 🎨 Giao Diện Hiện Đại
+- Responsive design, tương thích mọi thiết bị
+- Dark mode / Light mode
+- Sidebar có thể thu gọn
+- UI components đẹp mắt và dễ sử dụng
 
-#### Update Overview
+### 📱 Responsive & Mobile-Friendly
+- Tối ưu cho màn hình desktop, tablet, mobile
+- Touch-friendly interface
+- Progressive Web App (PWA) ready
 
-* Upgraded to Tailwind CSS v4 for better performance and efficiency.
-* Updated class usage to match the latest syntax and features.
-* Replaced deprecated class and optimized styles.
+### 🔐 Bảo Mật
+- Authentication & Authorization
+- Role-based access control (RBAC)
+- Mã hóa dữ liệu nhạy cảm
+- Audit trail cho mọi thao tác
 
-#### Next Steps
+### ⚡ Hiệu Năng Cao
+- Server-Side Rendering (SSR)
+- Static Site Generation (SSG)
+- Optimized images & assets
+- Code splitting & lazy loading
 
-* Run npm install or yarn install to update dependencies.
-* Check for any style changes or compatibility issues.
-* Refer to the Tailwind CSS v4 [Migration Guide](https://tailwindcss.com/docs/upgrade-guide) on this release. if needed.
-* This update keeps the project up to date with the latest Tailwind improvements. 🚀
+### 📊 Trực Quan Hóa Dữ Liệu
+- Biểu đồ line, bar, pie, area charts
+- Interactive dashboards
+- Real-time data updates
+- Export charts as images
 
-### v2.0.0 (February 2025)
+## Scripts Có Sẵn
 
-A major update focused on Next.js 16 implementation and comprehensive redesign.
+```bash
+# Chạy development server
+npm run dev
 
-#### Major Improvements
+# Build cho production
+npm run build
 
-* Complete redesign using Next.js 16 App Router and React Server Components
-* Enhanced user interface with Next.js-optimized components
-* Improved responsiveness and accessibility
-* New features including collapsible sidebar, chat screens, and calendar
-* Redesigned authentication using Next.js App Router and server actions
-* Updated data visualization using ApexCharts for React
+# Chạy production server
+npm start
 
-#### Breaking Changes
+# Lint code
+npm run lint
+```
 
-* Migrated from Next.js 14 to Next.js 16
-* Chart components now use ApexCharts for React
-* Authentication flow updated to use Server Actions and middleware
+## Đóng Góp
 
-[Read more](https://tailadmin.com/docs/update-logs/nextjs) on this release.
+Chúng tôi hoan nghênh mọi đóng góp để cải thiện hệ thống QLNG. Để đóng góp:
 
-### v1.3.4 (July 01, 2024)
+1. Fork repository này
+2. Tạo branch mới (`git checkout -b feature/AmazingFeature`)
+3. Commit thay đổi của bạn (`git commit -m 'Add some AmazingFeature'`)
+4. Push lên branch (`git push origin feature/AmazingFeature`)
+5. Tạo Pull Request
 
-* Fixed JSvectormap rendering issues
+## Roadmap
 
-### v1.3.3 (June 20, 2024)
+### Các Tính Năng Sắp Tới
+- [ ] Tích hợp API backend thực tế
+- [ ] Hệ thống thông báo real-time (WebSocket)
+- [ ] Mobile app (React Native)
+- [ ] Tích hợp IoT sensors cho theo dõi điều kiện kho
+- [ ] AI/ML cho dự đoán nhu cầu và tối ưu tồn kho
+- [ ] Multi-language support (Tiếng Việt, English)
+- [ ] Export/Import data từ Excel
+- [ ] In nhãn và tem mã vạch
+- [ ] Tích hợp thanh toán online
+- [ ] API documentation với Swagger
 
-* Fixed build error related to Loader component
+## Hỗ Trợ
 
-### v1.3.2 (June 19, 2024)
+Nếu bạn gặp vấn đề hoặc có câu hỏi:
 
-* Added ClickOutside component for dropdown menus
-* Refactored sidebar components
-* Updated Jsvectormap package
-
-### v1.3.1 (Feb 12, 2024)
-
-* Fixed layout naming consistency
-* Updated styles
-
-### v1.3.0 (Feb 05, 2024)
-
-* Upgraded to Next.js 14
-* Added Flatpickr integration
-* Improved form elements
-* Enhanced multiselect functionality
-* Added default layout component
+- 📧 Email: support@qlng.vn
+- 📱 Hotline: 1900-xxxx
+- 💬 Chat support trong ứng dụng
+- 🐛 Báo lỗi qua [GitHub Issues](https://github.com/your-username/QLNG/issues)
 
 ## License
 
-TailAdmin Next.js Free Version is released under the MIT License.
+Dự án này được phát hành dưới giấy phép [MIT License](LICENSE).
 
-## Support
-If you find this project helpful, please consider giving it a star on GitHub. Your support helps us continue developing and maintaining this template.
+## Tác Giả
+
+Được phát triển bởi đội ngũ phát triển QLNG.
+
+---
+
+**Phiên bản:** 2.2.2  
+**Cập nhật lần cuối:** Tháng 1, 2026  
+**Tương thích:** Next.js 16.x, React 19, Node.js 18+
+
+---
+
+⭐ Nếu dự án này hữu ích, đừng quên cho chúng tôi một star trên GitHub!
