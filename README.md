@@ -1,10 +1,10 @@
-# QLNG - Hệ Thống Quản Lý Nông Nghiệp
+# QLNG - Hệ Thống Quản Lý Nguồn Gốc Sản Phẩm
 
-Hệ thống quản lý nông nghiệp toàn diện được xây dựng trên **Next.js và Tailwind CSS**, cung cấp giải pháp quản lý sản phẩm, lô hàng, chất lượng, truy xuất nguồn gốc và nhiều tính năng khác cho doanh nghiệp nông nghiệp.
+Hệ thống quản lý và truy xuất nguồn gốc sản phẩm toàn diện được xây dựng trên **Next.js và Tailwind CSS**, cung cấp giải pháp theo dõi chuỗi cung ứng, xác thực sản phẩm, quản lý chứng chỉ chất lượng và truy xuất nguồn gốc minh bạch cho doanh nghiệp.
 
 ## Tổng Quan
 
-QLNG là một hệ thống quản lý nông nghiệp hiện đại, giúp doanh nghiệp theo dõi và quản lý toàn bộ quy trình sản xuất, chế biến và phân phối sản phẩm nông nghiệp. Hệ thống được xây dựng trên nền tảng công nghệ mới nhất:
+QLNG (Quản Lý Nguồn Gốc) là một hệ thống truy xuất nguồn gốc sản phẩm hiện đại, giúp doanh nghiệp và người tiêu dùng theo dõi hành trình của sản phẩm từ nguồn gốc đến tay người dùng cuối. Hệ thống đảm bảo tính minh bạch, chống hàng giả và nâng cao niềm tin của khách hàng. Được xây dựng trên nền tảng công nghệ mới nhất:
 
 * **Next.js 16.x** - Framework React với Server-Side Rendering
 * **React 19** - Thư viện UI hiện đại
@@ -13,45 +13,51 @@ QLNG là một hệ thống quản lý nông nghiệp hiện đại, giúp doanh
 
 ## Tính Năng Chính
 
+### � Truy Xuất Nguồn Gốc (Core Feature)
+- Tạo và quản lý mã QR code độc nhất cho từng sản phẩm/lô hàng
+- Theo dõi toàn bộ hành trình sản phẩm từ nguồn gốc đến người tiêu dùng
+- Ghi nhận chi tiết quy trình sản xuất, chế biến, phân phối
+- Xác thực sản phẩm chính hãng, chống hàng giả
+- Quét QR code để xem lịch sử đầy đủ của sản phẩm
+- Hiển thị thông tin minh bạch cho người tiêu dùng
+
 ### 📦 Quản Lý Sản Phẩm
-- Quản lý danh sách sản phẩm nông nghiệp (gạo, cà phê, trà, rau củ, v.v.)
-- Theo dõi kho hàng, giá cả, đơn vị tính
-- Phân loại sản phẩm theo danh mục
-- Cập nhật trạng thái sản phẩm (active/inactive)
+- Quản lý danh mục sản phẩm đa dạng (thực phẩm, điện tử, dược phẩm, v.v.)
+- Lưu trữ thông tin chi tiết: SKU, nhà sản xuất, xuất xứ
+- Theo dõi kho hàng và vị trí lưu trữ
+- Phân loại sản phẩm theo danh mục và nguồn gốc
 
 ### 🏭 Quản Lý Lô Hàng
-- Tạo và theo dõi lô hàng sản xuất
-- Ghi nhận ngày sản xuất, hạn sử dụng
-- Quản lý số lượng và vị trí kho
-- Theo dõi trạng thái lô hàng (pending, processing, completed, shipped)
+- Tạo và theo dõi từng lô hàng trong chuỗi cung ứng
+- Ghi nhận ngày sản xuất, hạn sử dụng, nguồn gốc nguyên liệu
+- Theo dõi trạng thái vận chuyển và phân phối
+- Quản lý số lượng và vị trí kho bãi theo thời gian thực
 
-### 🔍 Truy Xuất Nguồn Gốc
-- Tạo mã QR code cho từng lô hàng
-- Theo dõi quy trình sản xuất chi tiết
-- Quản lý chứng chỉ chất lượng
-- Xác thực sản phẩm qua QR code
-
-### 📊 Báo Cáo & Phân Tích
-- Dashboard tổng quan với biểu đồ trực quan
-- Báo cáo doanh thu, tồn kho
-- Phân tích xu hướng sản xuất
-- Theo dõi hiệu suất theo thời gian
-
-### 📍 Quản Lý Vị Trí
-- Quản lý kho bãi, vị trí lưu trữ
-- Theo dõi phân bổ sản phẩm theo kho
-- Tối ưu hóa không gian lưu trữ
-
-### ✅ Kiểm Soát Chất Lượng
-- Quản lý quy trình kiểm tra chất lượng
-- Ghi nhận kết quả kiểm định
-- Theo dõi tiêu chuẩn chất lượng
-- Quản lý chứng nhận và giấy phép
+### ✅ Quản Lý Chứng Chỉ & Chất Lượng
+- Lưu trữ và quản lý các chứng chỉ: ATTP, ISO, HACCP, v.v.
+- Ghi nhận kết quả kiểm định từ các cơ quan có thẩm quyền
+- Theo dõi hạn hiệu lực của chứng nhận
+- Đính kèm tài liệu chứng từ hợp pháp
+- Hiển thị chứng chỉ trong thông tin truy xuất
 
 ### 🎯 Blockchain & Bảo Mật
-- Tích hợp công nghệ blockchain để bảo mật dữ liệu
-- Đảm bảo tính minh bạch trong chuỗi cung ứng
-- Không thể thay đổi lịch sử giao dịch
+- Tích hợp công nghệ blockchain để bảo mật dữ liệu truy xuất
+- Đảm bảo tính bất biến của thông tin nguồn gốc
+- Chống giả mạo, chống làm giả lịch sử sản phẩm
+- Tạo niềm tin và minh bạch cho chuỗi cung ứng
+- Mỗi giao dịch được ghi nhận vĩnh viễn
+
+### 📊 Báo Cáo & Phân Tích
+- Dashboard tổng quan về lượt quét QR, sản phẩm được truy xuất
+- Phân tích hành vi người tiêu dùng khi tra cứu nguồn gốc
+- Báo cáo thống kê về chuỗi cung ứng
+- Theo dõi hiệu quả của chương trình truy xuất nguồn gốc
+
+### 📍 Quản Lý Vị Trí & Hành Trình
+- Theo dõi vị trí địa lý của sản phẩm trong chuỗi cung ứng
+- Ghi nhận các điểm chuyển giao
+- Quản lý kho bãi, trung tâm phân phối
+- Hiển thị bản đồ hành trình sản phẩm
 
 ## Yêu Cầu Hệ Thống
 
@@ -223,23 +229,24 @@ QLNG/
 - Touch-friendly interface
 - Progressive Web App (PWA) ready
 
-### 🔐 Bảo Mật
-- Authentication & Authorization
-- Role-based access control (RBAC)
-- Mã hóa dữ liệu nhạy cảm
-- Audit trail cho mọi thao tác
+### 🔐 Bảo Mật & Xác Thực
+- Authentication & Authorization đa cấp
+- Role-based access control (Nhà sản xuất, Nhà phân phối, Quản trị viên)
+- Mã hóa dữ liệu nhạy cảm và QR code chống giả
+- Audit trail đầy đủ cho mọi thao tác
+- Xác thực 2 lớp (2FA) cho tài khoản quan trọng
 
-### ⚡ Hiệu Năng Cao
-- Server-Side Rendering (SSR)
-- Static Site Generation (SSG)
-- Optimized images & assets
-- Code splitting & lazy loading
+### ⚡ Hiệu Năng & Trải Nghiệm
+- Server-Side Rendering (SSR) cho tốc độ tải nhanh
+- QR code scanning nhanh chóng, mượt mà
+- Optimized cho mobile devices
+- Cache thông tin để tra cứu offline
 
-### 📊 Trực Quan Hóa Dữ Liệu
-- Biểu đồ line, bar, pie, area charts
-- Interactive dashboards
-- Real-time data updates
-- Export charts as images
+### 📊 Trực Quan Hóa & Minh Bạch
+- Timeline trực quan cho hành trình sản phẩm
+- Biểu đồ thống kê lượt quét, truy xuất
+- Interactive dashboards cho doanh nghiệp
+- Giao diện thân thiện cho người tiêu dùng cuối
 
 ## Scripts Có Sẵn
 
@@ -259,7 +266,7 @@ npm run lint
 
 ## Đóng Góp
 
-Chúng tôi hoan nghênh mọi đóng góp để cải thiện hệ thống QLNG. Để đóng góp:
+Chúng tôi hoan nghênh mọi đóng góp để cải thiện hệ thống Quản Lý Nguồn Gốc. Để đóng góp:
 
 1. Fork repository này
 2. Tạo branch mới (`git checkout -b feature/AmazingFeature`)
