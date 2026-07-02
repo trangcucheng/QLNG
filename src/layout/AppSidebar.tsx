@@ -105,12 +105,12 @@ const othersItems: NavItem[] = [
   {
     icon: <Settings className="w-5 h-5" />,
     name: "Cài đặt",
-    path: "/cai-dat",
+    path: "/settings",
   },
   {
     icon: <HelpCircle className="w-5 h-5" />,
     name: "Hướng dẫn",
-    path: "/huong-dan",
+    path: "/guide",
   },
 ];
 
